@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f6f8;
+  font-family: "Cairo", sans-serif;
+  color: #24304a;
+  overflow: hidden;
+  padding: 0;
+}
+.container {
+  min-width: 90%;
+  position: relative;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* =========================
+   PAGE
+========================= */
+.page {
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+}
+/* =========================
+   BACKGROUND GEARS
+========================= */
+
+.background-gears {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.gear {
+  position: absolute;
+  color: #dfe2e8;
+  font-size: 120px;
+  opacity: 0.8;
+}
+
+/* Gear positions */
+.gear-1 {
+  top: 5px;
+  left: 25%;
+  font-size: 130px;
+  animation: rotate 20s linear infinite;
+}
+
+.gear-2 {
+  top: 40%;
+  left: 10%;
+  font-size: 70px;
+  color: #e7e9ed;
+  animation: rotate-reverse 12s linear infinite;
+}
+.gear-3 {
+  top: 5%;
+  right: 25%;
+  font-size: 55px;
+  animation: rotate 8s linear infinite;
+}
+
+.gear-4 {
+  right: 20%;
+  bottom: 5px;
+  font-size: 150px;
+  animation: rotate-reverse 20s linear infinite;
+}
+/* =========================
+   404
+========================= */
+
+.error-code {
+  position: relative;
+  z-index: 2;
+}
+
+.number {
+  font-size: clamp(100px, 20vw, 210px);
+  line-height: 1;
+  font-weight: 800;
+  color: #2c4f96;
+  text-shadow: 0 10px 25px rgba(44, 79, 150, 0.18);
+}
+
+/* =========================
+   CONTENT
+========================= */
+.content {
+  position: relative;
+  z-index: 3;
+  margin-top: 30px;
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 8px;
+  color: #2c4f96;
+  font-size: 14px;
+  font-weight: 700;
+}
+.eyebrow i {
+  font-size: 7px;
+  color: #4667ad;
+}
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(21px, 3vw, 30px);
+  font-weight: 800;
+}
+h1 span {
+  color: #e53935;
+}
+.description {
+  max-width: 500px;
+  margin: 0 auto 25px;
+  color: #6b7386;
+  font-size: 15px;
+  line-height: 1.8;
+}
+/* =========================
+   BUTTON
+========================= */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 28px;
+  border-radius: 50px;
+  background: #2c4f96;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 12px 24px rgba(31, 59, 115, 0.25);
+  transition: 0.25s ease;
+}
+.button:hover {
+  transform: translateY(-3px);
+  background: #4667ad;
+  box-shadow: 0 16px 30px rgba(31, 59, 115, 0.3);
+}
+.button i {
+  font-size: 16px;
+}
+.logo {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  width: 100px;
+}
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotate-reverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes show-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
