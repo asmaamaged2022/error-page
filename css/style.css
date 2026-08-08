@@ -5,7 +5,7 @@
 }
 
 body {
-  height: 100vh;
+  height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -55,7 +55,7 @@ body {
 /* Gear positions */
 .gear-1 {
   top: 5px;
-  left: 25%;
+  left: 15%;
   font-size: 130px;
   animation: rotate 20s linear infinite;
 }
