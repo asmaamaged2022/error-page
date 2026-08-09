@@ -2,18 +2,37 @@
    RESPONSIVE
 ========================= */
 @media (max-width: 1300px) {
+  /* Gear positions */
+  .gear-1,
+  .gear-2 {
+    left: 0%;
+  }
+  .gear-1,
+  .gear-4 {
+    font-size: 80px;
+  }
+  .gear-3,
+  .gear-4 {
+    right: 0%;
+  }
 }
 @media (min-width: 371px) and (max-width: 1300px) {
 }
 @media (min-width: 577px) and (max-width: 1300px) {
   .gear-1 {
     font-size: 80px;
+    left: 5%;
   }
   .gear-2 {
     font-size: 50px;
+    left: 5%;
+  }
+  .gear-3 {
+    right: 5%;
   }
   .gear-4 {
     font-size: 90px;
+    right: 5%;
   }
   .content {
     margin-top: 20px;
