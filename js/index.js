@@ -3,7 +3,7 @@ let errorType = document.querySelector(".errorType"),
   errorDescription = document.querySelector(".description"),
   title = document.querySelector("title");
 
-setErrorPage(501);
+setErrorPage();
 function setErrorPage(
   type = 404,
   msg = "Page Not Found",
